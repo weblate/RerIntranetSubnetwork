@@ -1,1 +1,13 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "Denne rapport tæller besøg fra det lokale intranet",
+        "SegmentHelp": "Indtast undernettets navn",
+        "SegmentName": "Undernetsegment",
+        "SettingDefaultTitle": "Medtag private standardnetværk",
+        "SettingDescription": "Et regulært udtryk, der omfatter alle undernettenes IP-adresser",
+        "SettingException": "Skal være et regulært udtryk",
+        "SettingTitle": "Regulært udtryk for undernet",
+        "SubnetworkName": "Undernettets navn",
+        "Title": "Intranetundernet"
+    }
+}
