@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "דוח זה סופר ביקורים מהאינטראנט המקומי",
+        "SegmentHelp": "יש להזין את שם תת-הרשת",
+        "SegmentName": "מקטע תת-רשת",
+        "SettingDefaultDescription": "מדידת כתובות IPv4 הנכללות בטווחים 127.x.x.x,‏ 192.x.x.x,‏ 10.x.x.x כתתי-רשתות",
+        "SettingDefaultTitle": "הכללת רשתות פרטיות סטנדרטיות",
+        "SettingDescription": "ביטוי רגולרי הכולל את כל כתובות ה-IP של תתי-הרשתות",
+        "SettingException": "חייב להיות ביטוי רגולרי",
+        "SettingTitle": "ביטוי רגולרי לתת-רשת",
+        "SubnetworkName": "שם תת-הרשת",
+        "Title": "תת-רשת אינטראנט"
+    }
+}
