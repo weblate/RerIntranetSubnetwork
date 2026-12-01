@@ -3,6 +3,7 @@
         "Description": "Denne rapport tæller besøg fra det lokale intranet",
         "SegmentHelp": "Indtast undernettets navn",
         "SegmentName": "Undernetsegment",
+        "SettingDefaultDescription": "Mål IPv4-adresser i 127.x.x.x, 192.x.x.x og 10.x.x.x som undernetværk",
         "SettingDefaultTitle": "Medtag private standardnetværk",
         "SettingDescription": "Et regulært udtryk, der omfatter alle undernettenes IP-adresser",
         "SettingException": "Skal være et regulært udtryk",
