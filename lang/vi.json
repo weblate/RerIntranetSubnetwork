@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "Báo cáo này đếm lượt truy cập từ mạng nội bộ cục bộ",
+        "SegmentHelp": "Nhập tên mạng con",
+        "SegmentName": "Phân đoạn mạng con",
+        "SettingDefaultDescription": "Đo lường các địa chỉ IPv4 thuộc 127.x.x.x, 192.x.x.x, 10.x.x.x dưới dạng mạng con",
+        "SettingDefaultTitle": "Bao gồm các mạng riêng tiêu chuẩn",
+        "SettingDescription": "Biểu thức chính quy bao gồm địa chỉ IP của tất cả mạng con",
+        "SettingException": "Phải là biểu thức chính quy",
+        "SettingTitle": "Biểu thức chính quy mạng con",
+        "SubnetworkName": "Tên mạng con",
+        "Title": "Mạng con nội bộ"
+    }
+}
