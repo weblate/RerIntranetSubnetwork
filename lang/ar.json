@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "يحصي هذا التقرير الزيارات من الإنترانت المحلية",
+        "SegmentHelp": "أدخل اسم الشبكة الفرعية",
+        "SegmentName": "قطاع الشبكة الفرعية",
+        "SettingDefaultDescription": "قياس عناوين IPv4 الواقعة ضمن 127.x.x.x و192.x.x.x و10.x.x.x كشبكات فرعية",
+        "SettingDefaultTitle": "تضمين الشبكات الخاصة القياسية",
+        "SettingDescription": "تعبير نمطي يشمل جميع عناوين IP للشبكات الفرعية",
+        "SettingException": "يجب أن يكون تعبيرًا نمطيًا",
+        "SettingTitle": "التعبير النمطي للشبكة الفرعية",
+        "SubnetworkName": "اسم الشبكة الفرعية",
+        "Title": "الشبكة الفرعية للإنترانت"
+    }
+}
