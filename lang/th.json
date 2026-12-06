@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "รายงานนี้นับการเข้าชมจากอินทราเน็ตภายใน",
+        "SegmentHelp": "ป้อนชื่อเครือข่ายย่อย",
+        "SegmentName": "กลุ่มข้อมูลเครือข่ายย่อย",
+        "SettingDefaultDescription": "วัดผลเป็นซับเน็ตเวิร์กสำหรับที่อยู่ IPv4 ที่อยู่ในช่วง 127.x.x.x, 192.x.x.x, 10.x.x.x",
+        "SettingDefaultTitle": "รวมเครือข่ายส่วนตัวมาตรฐาน",
+        "SettingDescription": "Regular expression ที่ครอบคลุมที่อยู่ IP ของเครือข่ายย่อยทั้งหมด",
+        "SettingException": "ต้องเป็น regular expression",
+        "SettingTitle": "Regular expression ของเครือข่ายย่อย",
+        "SubnetworkName": "ชื่อเครือข่ายย่อย",
+        "Title": "เครือข่ายย่อยอินทราเน็ต"
+    }
+}
