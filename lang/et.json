@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "See aruanne loendab kohaliku sisevõrgu külastusi",
+        "SegmentHelp": "Sisesta alamvõrgu nimi",
+        "SegmentName": "Alamvõrgu segment",
+        "SettingDefaultDescription": "Mõõda alamvõrkudena vahemikesse 127.x.x.x, 192.x.x.x ja 10.x.x.x kuuluvaid IPv4-aadresse",
+        "SettingDefaultTitle": "Kaasa standardsed privaatvõrgud",
+        "SettingDescription": "Regulaaravaldis, mis hõlmab kõigi alamvõrkude IP-aadresse",
+        "SettingException": "Peab olema regulaaravaldis",
+        "SettingTitle": "Alamvõrgu regulaaravaldis",
+        "SubnetworkName": "Alamvõrgu nimi",
+        "Title": "Sisevõrgu alamvõrk"
+    }
+}
