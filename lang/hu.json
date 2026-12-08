@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "Ez a jelentés a helyi intranetről érkező látogatásokat számolja.",
+        "SegmentHelp": "Adja meg az alhálózat nevét",
+        "SegmentName": "Alhálózati szegmens",
+        "SettingDefaultDescription": "A 127.x.x.x, 192.x.x.x és 10.x.x.x tartományokba tartozó IPv4-címek mérése alhálózatként",
+        "SettingDefaultTitle": "Szokásos privát hálózatok bevonása",
+        "SettingDescription": "Az összes alhálózati IP-címet lefedő reguláris kifejezés",
+        "SettingException": "Reguláris kifejezésnek kell lennie",
+        "SettingTitle": "Alhálózati reguláris kifejezés",
+        "SubnetworkName": "Alhálózat neve",
+        "Title": "Intranetes alhálózat"
+    }
+}
