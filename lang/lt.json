@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "Šioje ataskaitoje skaičiuojami apsilankymai iš vietinio intraneto",
+        "SegmentHelp": "Įveskite potinklio pavadinimą",
+        "SegmentName": "Potinklio segmentas",
+        "SettingDefaultDescription": "Laikyti IPv4 adresus iš 127.x.x.x, 192.x.x.x ir 10.x.x.x intervalų potinkliais",
+        "SettingDefaultTitle": "Įtraukti standartinius privačius tinklus",
+        "SettingDescription": "Reguliarioji išraiška, apimanti visus potinklių IP adresus",
+        "SettingException": "Turi būti reguliarioji išraiška",
+        "SettingTitle": "Potinklio reguliarioji išraiška",
+        "SubnetworkName": "Potinklio pavadinimas",
+        "Title": "Intraneto potinklis"
+    }
+}
