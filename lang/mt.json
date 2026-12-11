@@ -1,1 +1,14 @@
-{}
+{
+    "RerIntranetSubnetwork": {
+        "Description": "Dan ir-rapport jgħodd iż-żjarat mill-Intranet lokali",
+        "SegmentHelp": "Daħħal l-Isem tas-Sottonetwerk",
+        "SegmentName": "Segment tas-sottonetwerk",
+        "SettingDefaultDescription": "Kejjel bħala Sottonetwerks l-indirizzi IPv4 inklużi f'127.x.x.x, 192.x.x.x, 10.x.x.x",
+        "SettingDefaultTitle": "Inkludi n-netwerks privati standard",
+        "SettingDescription": "Espressjoni Regolari li tinkludi l-indirizzi IP kollha tas-sottonetwerks",
+        "SettingException": "Trid tkun espressjoni regolari",
+        "SettingTitle": "Espressjoni Regolari tas-Sottonetwerk",
+        "SubnetworkName": "Isem is-Sottonetwerk",
+        "Title": "Sottonetwerk tal-Intranet"
+    }
+}
